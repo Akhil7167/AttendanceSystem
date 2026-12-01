@@ -12,22 +12,6 @@
 `Classes` · `Interfaces` · `Delegates` · `Events` · `Collections`
 
 </div>
-
----
-
-## 👥 Team
-
-| 👤 Name | 🎓 Roll No. |
-|---|---|
-| [Member 1] | [Roll No.] |
-| [Member 2] | [Roll No.] |
-| [Member 3] | [Roll No.] |
-| [Member 4] | [Roll No.] |
-
-🏫 **[College / Department]**  ·  👨‍🏫 **Guide:** [Faculty Name]
-
----
-
 ## 🎯 Problem Statement
 
 Small offices still run on paper registers and spreadsheets. 😩
